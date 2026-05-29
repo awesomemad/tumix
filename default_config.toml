@@ -1,0 +1,31 @@
+# Legacy tumix 0.1 format — still loads; saved as tumix_config.toml after first run.
+
+[general]
+prefix = "C-a"
+base_index = 1
+pane_base_index = 1
+escape_time = 0
+focus_events = "on"
+mouse = "on"
+
+[appearance]
+status_position = "top"
+status_bg = "#1a1b26"
+status_fg = "#c0caf5"
+window_active_bg = "#7aa2f7"
+window_active_fg = "#1a1b26"
+window_inactive_bg = "#24283b"
+window_inactive_fg = "#565f89"
+
+[modules]
+vim_navigation = true
+aggressive_resize = true
+automatic_rename = true
+system_monitor = false
+
+[plugins]
+tpm = true
+tmux_resurrect = true
+tmux_continuum = true
+tmux_yank = true
+catppuccin = true

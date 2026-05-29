@@ -1,0 +1,22 @@
+[package]
+name = "tumix"
+version = "0.1.0"
+edition = "2021"
+description = "Interactive TUI for building and applying tmux configuration"
+license = "MIT"
+authors = ["CoderWeasley <92878934+CoderWeasley@users.noreply.github.com>"]
+readme = "README.md"
+repository = "https://github.com/CoderWeasley/tumix"
+homepage = "https://github.com/CoderWeasley/tumix"
+documentation = "https://docs.rs/tumix"
+keywords = ["tmux", "tui", "terminal", "configuration", "ratatui"]
+categories = ["command-line-utilities", "development-tools"]
+exclude = ["tumix_config.toml", "target/**", ".git/**"]
+
+[dependencies]
+ratatui = "0.26"
+crossterm = "0.27"
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+anyhow = "1.0"
+clap = { version = "4.4", features = ["derive"] }
